@@ -8,9 +8,9 @@ A hands-on Windows Server 2022 project demonstrating Enterprise File Server Admi
 
 In this project, I designed and implemented an **Enterprise File Server environment** using Windows Server 2022 to simulate how organizations securely manage departmental data.
 
-The goal was to build a centralized file management solution where users can access resources based on their roles while administrators can control permissions, manage storage usage, prevent unauthorized file storage, and monitor file activities.
+The objective was to build a centralized file management solution where users can access resources based on their roles while administrators can control permissions, manage storage usage, enforce security policies, and monitor file activities.
 
-This project goes beyond basic file sharing by implementing enterprise-level features used in real-world IT environments.
+This project goes beyond basic file sharing by implementing enterprise-level file management features used in real-world IT environments.
 
 ---
 
@@ -18,10 +18,10 @@ This project goes beyond basic file sharing by implementing enterprise-level fea
 
 - Build an enterprise file server infrastructure
 - Configure secure departmental file sharing
-- Implement role-based access control
+- Implement Role-Based Access Control (RBAC)
 - Manage permissions using Active Directory Security Groups
 - Configure NTFS and SMB Share Permissions
-- Control storage usage with FSRM quotas
+- Control storage usage using FSRM quotas
 - Restrict unauthorized file types
 - Automate file classification
 - Generate storage monitoring reports
@@ -59,7 +59,22 @@ This project goes beyond basic file sharing by implementing enterprise-level fea
 
 ## 1. Departmental File Sharing
 
-Created centralized shared folders:
+Created centralized departmental storage:
+
+Implemented secure access control based on department roles.
+
+---
+
+## 2. Permission Management
+
+Configured:
+
+- NTFS Permissions
+- SMB Share Permissions
+- Active Directory Security Groups
+- Role-Based Access Control (RBAC)
+
+Security Groups:
 
 ---
 
@@ -69,57 +84,85 @@ Configured:
 
 ✅ Storage Quotas  
 ✅ File Screening  
-✅ Automatic Classification  
+✅ Automatic File Classification  
 ✅ Storage Reports  
 
 ---
 
+# 🏗️ Network Architecture
+             DC001
+    Windows Server 2022
+
+   AD DS | DNS | DHCP
+          |
+          |
+ Enterprise File Server
+          |
+          |
+        PC001
+   Domain Joined Client
+   
+---
+
 # 📸 Project Screenshots
 
-## FSRM Dashboard
+## 1. Server Manager Dashboard
 
-![FSRM Dashboard](screenshots/01-fsrm-dashboard.png)
+![Server Manager Dashboard](screenshots/1.%20Server%20Manager%20Dashboard.png)
 
+---
 
-## Company Data Structure
+## 2. CompanyData Folder Structure
 
-![CompanyData](screenshots/02-companydata-folder-structure.png)
+![CompanyData Folder Structure](screenshots/2.%20CompanyData%20Folder%20Structure.png)
 
+---
 
-## Active Directory Groups
+## 3. Active Directory Users And Groups
 
-![AD Groups](screenshots/03-active-directory-security-groups.png)
+![Active Directory Users And Groups](screenshots/3.%20Active%20Directory%20Users%20And%20Groups.png)
 
+---
 
-## File Share Configuration
+## 4. Shared Folder
 
-![Shares](screenshots/04-file-share-configuration.png)
+![Shared Folder](screenshots/4.%20Shared%20Folder.png)
 
+---
 
-## NTFS Permissions
+## 5. NTFS Permissions
 
-![NTFS](screenshots/05-ntfs-permissions.png)
+![NTFS Permissions](screenshots/5.%20NTFS%20Permissions.png)
 
+---
 
-## Storage Quota
+## 6. SMB Share Permission
 
-![Quota](screenshots/06-storage-quota.png)
+![SMB Share Permission](screenshots/6.%20SMB%20Share%20Permission.png)
 
+---
 
-## File Screening
+## 7. FSRM Dashboard
 
-![File Screening](screenshots/07-file-screening.png)
+![FSRM Dashboard](screenshots/7.%20FSRM%20Dashboard.png)
 
+---
 
-## Classification Rules
+## 8. Storage Quota
 
-![Classification](screenshots/08-classification-rules.png)
+![Storage Quota](screenshots/8.%20Storage%20quota.png)
 
+---
 
-## Storage Reports
+## 9. File Screening
 
-![Reports](screenshots/09-storage-reports.png)
+![File Screening](screenshots/9.%20File%20Screening.png)
 
+---
+
+## 10. Client Access Test
+
+![Client Access Test](screenshots/10.%20Client%20Access%20Test.png)
 
 ---
 
@@ -127,19 +170,20 @@ Configured:
 
 Through this project, I gained practical experience in:
 
-- Enterprise file server deployment
-- Windows Server administration
+- Enterprise File Server deployment
+- Windows Server Administration
 - Active Directory integration
 - Secure access management
-- Permission troubleshooting
-- Storage management
-- Enterprise IT infrastructure practices
+- NTFS and SMB permission management
+- Storage management using FSRM
+- File Screening and Classification
+- Troubleshooting permission and access issues
 
 ---
 
 # 🚀 Future Improvements
 
-Future enhancements planned:
+Planned enhancements:
 
 - DFS Namespace & DFS Replication
 - Windows Server Backup
