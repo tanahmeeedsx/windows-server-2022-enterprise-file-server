@@ -60,3 +60,107 @@ This project goes beyond basic file sharing by implementing enterprise-level fea
 ## 1. Departmental File Sharing
 
 Created centralized shared folders:
+
+---
+
+## 3. File Server Resource Manager (FSRM)
+
+Configured:
+
+✅ Storage Quotas  
+✅ File Screening  
+✅ Automatic Classification  
+✅ Storage Reports  
+
+---
+
+# 📸 Project Screenshots
+
+## FSRM Dashboard
+
+![FSRM Dashboard](screenshots/01-fsrm-dashboard.png)
+
+
+## Company Data Structure
+
+![CompanyData](screenshots/02-companydata-folder-structure.png)
+
+
+## Active Directory Groups
+
+![AD Groups](screenshots/03-active-directory-security-groups.png)
+
+
+## File Share Configuration
+
+![Shares](screenshots/04-file-share-configuration.png)
+
+
+## NTFS Permissions
+
+![NTFS](screenshots/05-ntfs-permissions.png)
+
+
+## Storage Quota
+
+![Quota](screenshots/06-storage-quota.png)
+
+
+## File Screening
+
+![File Screening](screenshots/07-file-screening.png)
+
+
+## Classification Rules
+
+![Classification](screenshots/08-classification-rules.png)
+
+
+## Storage Reports
+
+![Reports](screenshots/09-storage-reports.png)
+
+
+---
+
+# 💡 Key Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Enterprise file server deployment
+- Windows Server administration
+- Active Directory integration
+- Secure access management
+- Permission troubleshooting
+- Storage management
+- Enterprise IT infrastructure practices
+
+---
+
+# 🚀 Future Improvements
+
+Future enhancements planned:
+
+- DFS Namespace & DFS Replication
+- Windows Server Backup
+- Print Server Deployment
+- Remote Desktop Services (RDS)
+- Hyper-V Virtualization
+- Microsoft Entra ID Integration
+
+---
+
+# 👨‍💻 Skills Demonstrated
+
+`Windows Server`  
+`Active Directory`  
+`File Server Administration`  
+`NTFS Permissions`  
+`SMB`  
+`FSRM`  
+`System Administration`  
+`Enterprise Infrastructure`
+
+---
+
+⭐ This project is part of my continuous journey toward becoming a **System Administrator / Network Engineer** through hands-on enterprise infrastructure projects.
