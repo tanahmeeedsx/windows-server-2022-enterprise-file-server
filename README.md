@@ -1,4 +1,4 @@
-# 🚀 Advanced Enterprise File Server Administration on Windows Server 2022
+# 🚀 Windows File Server
 
 A hands-on Windows Server 2022 project demonstrating Enterprise File Server Administration using Active Directory, NTFS Permissions, SMB Shares, and File Server Resource Manager (FSRM).
 
